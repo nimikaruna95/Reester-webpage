@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: black;
+    color:white;
+    padding: 15px;
+}
+h1{
+    text-align: center;
+}
+li{
+    display: inline-block;       
+}
+ul{
+    margin-left: 45%;
+}
+li{
+    color: gray;
+    cursor: pointer;
+}
+li:hover{
+    color:white;
+}
+.box{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    background-color: black; width: 220px;
+    
+}
+.newbox{
+    padding: 30px;
+    margin-left: 280px;
+}
+button{
+    margin-left: 35px;
+}
+p{
+    color:white ;
+}
+button:hover{
+    color: green;
+}
+.contact{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.end{
+    color: black;
+    text-align: center;
+}
